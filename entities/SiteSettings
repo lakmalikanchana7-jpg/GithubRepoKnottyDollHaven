@@ -1,0 +1,127 @@
+{
+  "name": "SiteSettings",
+  "type": "object",
+  "properties": {
+    "hero_mode": {
+      "type": "string",
+      "enum": [
+        "banner",
+        "side_image"
+      ],
+      "default": "side_image"
+    },
+    "hero_image_url": {
+      "type": "string"
+    },
+    "hero_video_url": {
+      "type": "string"
+    },
+    "checkout_bg_url": {
+      "type": "string"
+    },
+    "contact_whatsapp": {
+      "type": "string"
+    },
+    "contact_gmail": {
+      "type": "string"
+    },
+    "contact_messenger": {
+      "type": "string"
+    },
+    "contact_custom_text": {
+      "type": "string"
+    },
+    "delivery_fee_nzd": {
+      "type": "number",
+      "default": 0
+    },
+    "post_purchase_text": {
+      "type": "string"
+    },
+    "payment_stripe_pk": {
+      "type": "string"
+    },
+    "payment_stripe_sk": {
+      "type": "string"
+    },
+    "payment_paypal_client_id": {
+      "type": "string"
+    },
+    "payment_paypal_secret": {
+      "type": "string"
+    },
+    "payment_base44_enabled": {
+      "type": "boolean",
+      "default": false
+    },
+    "active_payment_method": {
+      "type": "string",
+      "enum": [
+        "stripe",
+        "paypal",
+        "base44"
+      ],
+      "default": "stripe"
+    },
+    "store_name": {
+      "type": "string",
+      "default": "Knotty Dolls Haven"
+    },
+    "store_tagline": {
+      "type": "string",
+      "default": "Handmade with love"
+    },
+    "notification_email": {
+      "type": "string",
+      "default": "lakmalikanchana7@gmail.com"
+    },
+    "supabase_url": {
+      "type": "string"
+    },
+    "supabase_anon_key": {
+      "type": "string"
+    },
+    "product_categories": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Custom product categories defined by admin",
+      "default": [
+        "boho",
+        "mini",
+        "seasonal",
+        "other"
+      ]
+    },
+    "rewards_info_title": {
+      "type": "string",
+      "default": "Knotty Rewards"
+    },
+    "rewards_info_intro": {
+      "type": "string",
+      "default": "Earn Knotty Points with every purchase and redeem them for beautiful handmade dolls. Here's everything you need to know."
+    },
+    "rewards_info_how_earn": {
+      "type": "string",
+      "default": "How to Earn Points"
+    },
+    "rewards_info_how_earn_body": {
+      "type": "string",
+      "default": "\u2022 Earn points with every purchase \u2014 the more you buy, the more you earn.\n\u2022 Enter special claim codes to unlock bonus points.\n\u2022 Complete fun challenges and earn cards to stack up your balance."
+    },
+    "rewards_info_how_claim": {
+      "type": "string",
+      "default": "How to Claim Rewards"
+    },
+    "rewards_info_how_claim_body": {
+      "type": "string",
+      "default": "\u2022 Use your points to buy dolls outright \u2014 just look for the 'Buy with Points' button on any eligible product.\n\u2022 Redeem a code for a free doll and claim it directly from the product page.\n\u2022 Keep an eye on your points balance in the top right corner."
+    },
+    "rewards_info_button_label": {
+      "type": "string",
+      "default": "Go to Rewards"
+    }
+  },
+  "required": []
+}

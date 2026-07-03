@@ -1,0 +1,47 @@
+{
+  "name": "CartItem",
+  "type": "object",
+  "properties": {
+    "session_id": {
+      "type": "string"
+    },
+    "user_id": {
+      "type": "string"
+    },
+    "product_id": {
+      "type": "string"
+    },
+    "product_title": {
+      "type": "string"
+    },
+    "product_image": {
+      "type": "string"
+    },
+    "quantity": {
+      "type": "number",
+      "default": 1
+    },
+    "unit_price_nzd": {
+      "type": "number"
+    },
+    "selected_option": {
+      "type": "string"
+    },
+    "option_extra_price": {
+      "type": "number",
+      "default": 0
+    },
+    "paid_with_points": {
+      "type": "boolean",
+      "default": false
+    },
+    "points_price": {
+      "type": "number",
+      "default": 0
+    }
+  },
+  "required": [
+    "product_id",
+    "quantity"
+  ]
+}

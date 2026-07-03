@@ -1,0 +1,59 @@
+{
+  "name": "RewardCode",
+  "type": "object",
+  "properties": {
+    "code": {
+      "type": "string",
+      "description": "The code string players type in"
+    },
+    "reward_type": {
+      "type": "string",
+      "enum": [
+        "points",
+        "free_product",
+        "free_product_under_price"
+      ],
+      "default": "points"
+    },
+    "points_amount": {
+      "type": "number",
+      "default": 0
+    },
+    "product_id": {
+      "type": "string",
+      "description": "Product ID if reward_type is free_product"
+    },
+    "product_title": {
+      "type": "string"
+    },
+    "product_image": {
+      "type": "string"
+    },
+    "max_product_price": {
+      "type": "number",
+      "default": 0,
+      "description": "If reward_type is free_product_under_price, any doll at or below this price is claimable"
+    },
+    "max_uses": {
+      "type": "number",
+      "default": -1,
+      "description": "-1 = unlimited"
+    },
+    "times_used": {
+      "type": "number",
+      "default": 0
+    },
+    "is_active": {
+      "type": "boolean",
+      "default": true
+    },
+    "expires_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "required": [
+    "code",
+    "reward_type"
+  ]
+}

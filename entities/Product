@@ -1,0 +1,153 @@
+{
+  "name": "Product",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "price_nzd": {
+      "type": "number"
+    },
+    "sale_discount_type": {
+      "type": "string",
+      "enum": [
+        "none",
+        "percentage",
+        "amount"
+      ],
+      "default": "none"
+    },
+    "sale_discount_value": {
+      "type": "number",
+      "default": 0
+    },
+    "images": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Array of image URLs"
+    },
+    "video_url": {
+      "type": "string"
+    },
+    "hover_image_url": {
+      "type": "string"
+    },
+    "hover_video_url": {
+      "type": "string"
+    },
+    "hover_media_type": {
+      "type": "string",
+      "enum": [
+        "none",
+        "image",
+        "video"
+      ],
+      "default": "none"
+    },
+    "options": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "image_url": {
+            "type": "string"
+          },
+          "extra_price_nzd": {
+            "type": "number",
+            "default": 0
+          }
+        }
+      }
+    },
+    "documents": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "knotty_points_reward": {
+      "type": "number",
+      "default": 0,
+      "description": "Points awarded on purchase"
+    },
+    "knotty_points_price": {
+      "type": "number",
+      "default": 0,
+      "description": "Points needed to buy with points"
+    },
+    "points_purchase_enabled": {
+      "type": "boolean",
+      "default": false
+    },
+    "delivery_available": {
+      "type": "boolean",
+      "default": true
+    },
+    "pickup_available": {
+      "type": "boolean",
+      "default": true
+    },
+    "delivery_fee_override": {
+      "type": "number"
+    },
+    "is_featured": {
+      "type": "boolean",
+      "default": false
+    },
+    "featured_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "is_active": {
+      "type": "boolean",
+      "default": true
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "boho",
+        "mini",
+        "seasonal",
+        "other"
+      ],
+      "default": "other"
+    },
+    "stock_count": {
+      "type": "number",
+      "default": -1,
+      "description": "-1 means unlimited"
+    },
+    "external_payment_url": {
+      "type": "string",
+      "description": "Direct URL to Stripe/PayPal payment page for this product"
+    },
+    "external_payment_label": {
+      "type": "string",
+      "description": "Button label e.g. Pay via PayPal",
+      "default": "Buy Now"
+    }
+  },
+  "required": [
+    "title",
+    "price_nzd"
+  ]
+}

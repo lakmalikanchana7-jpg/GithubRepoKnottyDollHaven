@@ -1,0 +1,122 @@
+{
+  "name": "Order",
+  "type": "object",
+  "properties": {
+    "order_number": {
+      "type": "string"
+    },
+    "customer_email": {
+      "type": "string"
+    },
+    "customer_name": {
+      "type": "string"
+    },
+    "customer_phone": {
+      "type": "string"
+    },
+    "user_id": {
+      "type": "string"
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "product_id": {
+            "type": "string"
+          },
+          "product_title": {
+            "type": "string"
+          },
+          "product_image": {
+            "type": "string"
+          },
+          "quantity": {
+            "type": "number"
+          },
+          "unit_price_nzd": {
+            "type": "number"
+          },
+          "selected_option": {
+            "type": "string"
+          },
+          "paid_with_points": {
+            "type": "boolean"
+          },
+          "points_used": {
+            "type": "number"
+          }
+        }
+      }
+    },
+    "subtotal_nzd": {
+      "type": "number"
+    },
+    "delivery_fee_nzd": {
+      "type": "number",
+      "default": 0
+    },
+    "total_nzd": {
+      "type": "number"
+    },
+    "fulfillment_type": {
+      "type": "string",
+      "enum": [
+        "delivery",
+        "pickup"
+      ],
+      "default": "delivery"
+    },
+    "delivery_address": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "placed",
+        "confirmed",
+        "packed",
+        "dispatched",
+        "delivered"
+      ],
+      "default": "placed"
+    },
+    "payment_method": {
+      "type": "string",
+      "enum": [
+        "stripe",
+        "paypal",
+        "base44",
+        "points"
+      ]
+    },
+    "payment_id": {
+      "type": "string"
+    },
+    "payment_status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "paid",
+        "failed"
+      ],
+      "default": "pending"
+    },
+    "points_earned": {
+      "type": "number",
+      "default": 0
+    },
+    "review_invite_sent": {
+      "type": "boolean",
+      "default": false
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "customer_email",
+    "items",
+    "total_nzd"
+  ]
+}

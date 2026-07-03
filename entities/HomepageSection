@@ -1,0 +1,48 @@
+{
+  "name": "HomepageSection",
+  "type": "object",
+  "properties": {
+    "order": {
+      "type": "number"
+    },
+    "heading": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "image_url": {
+      "type": "string"
+    },
+    "video_url": {
+      "type": "string"
+    },
+    "media_type": {
+      "type": "string",
+      "enum": [
+        "image",
+        "video"
+      ],
+      "default": "image"
+    },
+    "animation_style": {
+      "type": "string",
+      "enum": [
+        "pinned_zoom",
+        "diagonal_split",
+        "floating_cards",
+        "horizontal_slide",
+        "staggered_grid"
+      ],
+      "default": "pinned_zoom"
+    },
+    "is_active": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "required": [
+    "order",
+    "heading"
+  ]
+}

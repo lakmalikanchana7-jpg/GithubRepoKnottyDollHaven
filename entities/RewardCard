@@ -1,0 +1,55 @@
+{
+  "name": "RewardCard",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "external_url": {
+      "type": "string"
+    },
+    "image_url": {
+      "type": "string"
+    },
+    "documents": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "terms": {
+      "type": "string"
+    },
+    "button_label": {
+      "type": "string",
+      "default": "Play & Earn"
+    },
+    "points_hint": {
+      "type": "string",
+      "description": "e.g. Earn up to 200 points"
+    },
+    "is_active": {
+      "type": "boolean",
+      "default": true
+    },
+    "order": {
+      "type": "number",
+      "default": 0
+    }
+  },
+  "required": [
+    "title",
+    "external_url"
+  ]
+}

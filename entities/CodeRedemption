@@ -1,0 +1,42 @@
+{
+  "name": "CodeRedemption",
+  "type": "object",
+  "properties": {
+    "code_id": {
+      "type": "string"
+    },
+    "code": {
+      "type": "string"
+    },
+    "user_id": {
+      "type": "string"
+    },
+    "reward_type": {
+      "type": "string"
+    },
+    "points_earned": {
+      "type": "number",
+      "default": 0
+    },
+    "product_id": {
+      "type": "string"
+    },
+    "product_title": {
+      "type": "string"
+    },
+    "max_product_price": {
+      "type": "number",
+      "default": 0,
+      "description": "For free_product_under_price rewards: any doll at or below this price is claimable"
+    },
+    "claimed": {
+      "type": "boolean",
+      "default": false,
+      "description": "True once the free product has been formally claimed"
+    }
+  },
+  "required": [
+    "code_id",
+    "user_id"
+  ]
+}
